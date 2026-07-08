@@ -1,0 +1,5 @@
+secret.key
+vault.csv
+__pycache__/
+*.pyc
+.env
